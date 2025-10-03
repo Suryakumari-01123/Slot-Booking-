@@ -14,14 +14,6 @@ This project allows users to book available time slots and prevents double booki
 
 ---
 
-## Screenshots
-
-![Slot Booking Screenshot](/Screenshot(186).png)
-
-*Replace `images/screenshot.png` with your actual image path if different.*
-
----
-
 ## How to Use
 
 1. Clone the repository:
