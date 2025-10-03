@@ -1,0 +1,2176 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2025-09-19 04:08:36">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>Slot Booking</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>900419fd83487210fc59f7a6feaad351</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6b421d46838cb210fc59f7a6feaad336</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_null</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element/&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value="Collection"&gt;collection&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:42:31&lt;/sys_created_on&gt;&lt;sys_id&gt;6525517183887210fc59f7a6feaad358&lt;/sys_id&gt;&lt;sys_name&gt;u_slot_booking&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_null&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:42:31&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>845027531</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>23421d46838cb210fc59f7a6feaad338</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3442000000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>b925517190887210f9fffe67071ef075</update_guid>
+<update_guid_history>b925517190887210f9fffe67071ef075:845027531</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_1_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_1" label="1" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_1</element><help/><hint/><label>1</label><language>en</language><name>u_slot_booking</name><plural>1s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>47f699f183887210fc59f7a6feaad314</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_1_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1224862149</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>23421d46838cb210fc59f7a6feaad33b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c130000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.1</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>57f699f134887210be96f75b87547c74</update_guid>
+<update_guid_history>57f699f134887210be96f75b87547c74:-1224862149</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_4072a57183c87210fc59f7a6feaad394</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_booking_day&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Day wise slot info&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+ var day = g_form.getValue('u_booking_day');
+ if(day == 'monday')
+ {
+	g_form.setDisplay('u_1',true)
+	g_form.setDisplay('u_2',true)
+	g_form.setDisplay('u_3',true)
+	g_form.setDisplay('u_4',true)
+	g_form.setDisplay('u_5',true)
+	g_form.setDisplay('u_6',true)
+	g_form.setDisplay('u_7',true)
+	g_form.setDisplay('u_8',true)
+	g_form.setDisplay('u_9',true)
+	g_form.setDisplay('u_10',true)
+ }
+ else if(day == 'tuesday')
+ {
+	g_form.setDisplay('u_1',true)
+	g_form.setDisplay('u_2',true)
+	g_form.setDisplay('u_3',true)
+	g_form.setDisplay('u_4',true)
+	g_form.setDisplay('u_5',true)
+	g_form.setDisplay('u_6',true)
+	g_form.setDisplay('u_7',true)
+	g_form.setDisplay('u_8',true)
+	g_form.setDisplay('u_9',true)
+	g_form.setDisplay('u_10',true)
+ }
+ else  if(day == 'wednesday')
+ {
+	g_form.setDisplay('u_1',true)
+	g_form.setDisplay('u_2',true)
+	g_form.setDisplay('u_3',true)
+	g_form.setDisplay('u_4',true)
+	g_form.setDisplay('u_5',true)
+	g_form.setDisplay('u_6',true)
+	g_form.setDisplay('u_7',true)
+	g_form.setDisplay('u_8',true)
+	g_form.setDisplay('u_9',true)
+	g_form.setDisplay('u_10',true)
+ }
+else  if(day == 'thursday')
+ {
+	g_form.setDisplay('u_1',true)
+	g_form.setDisplay('u_2',true)
+	g_form.setDisplay('u_3',true)
+	g_form.setDisplay('u_4',true)
+	g_form.setDisplay('u_5',true)
+	g_form.setDisplay('u_6',true)
+	g_form.setDisplay('u_7',true)
+	g_form.setDisplay('u_8',true)
+	g_form.setDisplay('u_9',true)
+	g_form.setDisplay('u_10',true)
+ }
+ else  if(day == 'friday')
+ {
+	g_form.setDisplay('u_1',true)
+	g_form.setDisplay('u_2',true)
+	g_form.setDisplay('u_3',true)
+	g_form.setDisplay('u_4',true)
+	g_form.setDisplay('u_5',true)
+	g_form.setDisplay('u_6',true)
+	g_form.setDisplay('u_7',true)
+	g_form.setDisplay('u_8',true)
+	g_form.setDisplay('u_9',true)
+	g_form.setDisplay('u_10',true)
+ }
+  else  if(day == 'saturday')
+ {
+	g_form.setDisplay('u_1',true)
+	g_form.setDisplay('u_2',true)
+	g_form.setDisplay('u_3',true)
+	g_form.setDisplay('u_4',true)
+	g_form.setDisplay('u_5',true)
+	g_form.setDisplay('u_6',true)
+	g_form.setDisplay('u_7',true)
+	g_form.setDisplay('u_8',true)
+	g_form.setDisplay('u_9',true)
+	g_form.setDisplay('u_10',true)
+ }
+ else  
+ {
+	g_form.setDisplay('u_1',false)
+	g_form.setDisplay('u_2',false)
+	g_form.setDisplay('u_3',false)
+	g_form.setDisplay('u_4',false)
+	g_form.setDisplay('u_5',false)
+	g_form.setDisplay('u_6',false)
+	g_form.setDisplay('u_7',false)
+	g_form.setDisplay('u_8',false)
+	g_form.setDisplay('u_9',false)
+	g_form.setDisplay('u_10',false)
+ }
+   //Type appropriate comment here, and begin script below
+   
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 11:23:05&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;4072a57183c87210fc59f7a6feaad394&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Day wise slot info&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_4072a57183c87210fc59f7a6feaad394&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 11:23:05&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-924579056</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>23421d46838cb210fc59f7a6feaad34b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c904f6f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Day wise slot info</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>6a2cad3d20c87210b9434fcdfb1cb84c</update_guid>
+<update_guid_history>6a2cad3d20c87210b9434fcdfb1cb84c:-924579056</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_e125517183887210fc59f7a6feaad34e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>e125517183887210fc59f7a6feaad34e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking.u_slot_booking_user</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="u_slot_booking">dd25517183887210fc59f7a6feaad34a</sys_security_acl><sys_update_name>sys_security_acl_role_e125517183887210fc59f7a6feaad34e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><sys_user_role display_value="u_slot_booking_user" name="u_slot_booking_user">34251db983487210fc59f7a6feaad3ab</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>860665236</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>23421d46838cb210fc59f7a6feaad34e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343d3f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking.u_slot_booking_user</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>e525517138887210406de4f567c38550</update_guid>
+<update_guid_history>e525517138887210406de4f567c38550:860665236</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_name</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_name" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;Name&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value="Reference"&gt;reference&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;32&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference display_value="" name="sys_user"&gt;sys_user&lt;/reference&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:42:30&lt;/sys_created_on&gt;&lt;sys_id&gt;22b4553183887210fc59f7a6feaad378&lt;/sys_id&gt;&lt;sys_name&gt;Name&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_name&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:42:30&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1762760755</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>27421d46838cb210fc59f7a6feaad33a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c34397a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking.u_name</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>9d2551718e887210b07c059a29360a06</update_guid>
+<update_guid_history>9d2551718e887210b07c059a29360a06:-1762760755</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_today_date_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_today_date" label="Today Date" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_today_date</element><help/><hint/><label>Today Date</label><language>en</language><name>u_slot_booking</name><plural>Today Dates</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:59:56</sys_created_on><sys_id>a02959b583887210fc59f7a6feaad3d2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Today Date</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_today_date_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:59:56</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-206150133</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>27421d46838cb210fc59f7a6feaad33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c4430ad0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.Today Date</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>642999b56e887210d118d355d846c071</update_guid>
+<update_guid_history>642999b56e887210d118d355d846c071:-206150133</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_126a3af58340b210fc59f7a6feaad338</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_4&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking four&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var four = g_form.getValue('u_4');
+   if (four == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:04:57&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;126a3af58340b210fc59f7a6feaad338&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking four&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_126a3af58340b210fc59f7a6feaad338&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:04:57&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-448708063</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>27421d46838cb210fc59f7a6feaad34a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dc94b990000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking four</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>9e6a3af13c80b2102d090f7d216118b6</update_guid>
+<update_guid_history>9e6a3af13c80b2102d090f7d216118b6:-448708063</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_dd25517183887210fc59f7a6feaad34a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Default access control on u_slot_booking</description><local_or_existing>Existing</local_or_existing><name>u_slot_booking</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>dd25517183887210fc59f7a6feaad34a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_dd25517183887210fc59f7a6feaad34a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-784208395</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>27421d46838cb210fc59f7a6feaad34d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343d120000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>51255171f0887210bf6e8c8b30935e4d</update_guid>
+<update_guid_history>51255171f0887210bf6e8c8b30935e4d:-784208395</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_7</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_7" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;7&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_7&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:33&lt;/sys_created_on&gt;&lt;sys_id&gt;e6865db183887210fc59f7a6feaad3c5&lt;/sys_id&gt;&lt;sys_name&gt;7&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_7&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:33&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>495917730</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>2b421d46838cb210fc59f7a6feaad339</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9ba70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.7</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>5ff699f1ad887210c319ba44e5eb1c6b</update_guid>
+<update_guid_history>5ff699f1ad887210c319ba44e5eb1c6b:495917730,0bf699f143887210c10e946494a60d01:495917730</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_9_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_9" label="9" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_9</element><help/><hint/><label>9</label><language>en</language><name>u_slot_booking</name><plural>9s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>cff699f183887210fc59f7a6feaad322</sys_id><sys_mod_count>0</sys_mod_count><sys_name>9</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_9_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1868389659</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>2b421d46838cb210fc59f7a6feaad33c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c7b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.9</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>57f699f1348872104357ea0ae1ba1581</update_guid>
+<update_guid_history>57f699f1348872104357ea0ae1ba1581:1868389659</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_f7f9b2b18380b210fc59f7a6feaad3f8</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_2&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking two&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var two = g_form.getValue('u_2');
+   if (two == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:03:08&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;f7f9b2b18380b210fc59f7a6feaad3f8&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking two&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_f7f9b2b18380b210fc59f7a6feaad3f8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:03:08&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1497353305</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>2b421d46838cb210fc59f7a6feaad34c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dc7a2110000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking two</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>fff9b2b1d780b210a4fecc1893720ff9</update_guid>
+<update_guid_history>fff9b2b1d780b210a4fecc1893720ff9:1497353305</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_3</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_3" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;3&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_3&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:32&lt;/sys_created_on&gt;&lt;sys_id&gt;ed765db183887210fc59f7a6feaad3bd&lt;/sys_id&gt;&lt;sys_name&gt;3&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_3&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:32&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1125184794</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>2f421d46838cb210fc59f7a6feaad338</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9b200000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.3</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>d3f699f1328872106a9452f48ddf784a</update_guid>
+<update_guid_history>d3f699f1328872106a9452f48ddf784a:1125184794,03f659f1f488721090d7ceca328547ec:1125184794</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_5_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_5" label="5" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_5</element><help/><hint/><label>5</label><language>en</language><name>u_slot_booking</name><plural>5s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>43f699f183887210fc59f7a6feaad31e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>5</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_5_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1825719893</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>2f421d46838cb210fc59f7a6feaad33b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c480000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.5</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>5ff699f171887210b50e88260eb8e57a</update_guid>
+<update_guid_history>5ff699f171887210b50e88260eb8e57a:-1825719893</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_8e7a09868388b210fc59f7a6feaad32f</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_today_date&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking Check Dates&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+var today = new Date();
+
+var day = today.getDate();
+var month = today.getMonth()+1;
+var year = today.getFullYear();
+
+day = day&lt;10?'0'+ day:day;
+month = month&lt;10?'0'+month:month;
+
+var formattedDate = year+'-'+month+'-'+day;
+
+var selectedDate = g_form.getValue('u_today_date');
+
+if(formattedDate&lt;=selectedDate) 
+{
+    g_form.clearMessages();
+} 
+else 
+{
+    g_form.addErrorMessage("Please select : "+formattedDate+" or future dates");
+    g_form.setValue('u_today_date','');
+}
+    //Type appropriate comment here, and begin script below
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-19 03:42:47&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;8e7a09868388b210fc59f7a6feaad32f&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking Check Dates&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_8e7a09868388b210fc59f7a6feaad32f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-19 04:01:04&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1230959029</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>2f421d46838cb210fc59f7a6feaad34b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1996021fe880000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking Check Dates</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>e1905942b180b2103f6a633aafeac2cf</update_guid>
+<update_guid_history>e1905942b180b2103f6a633aafeac2cf:-1230959029,7a105102858cb2105fefebd20e26fd55:1160468143,6a5ecdce9d4cb21037727c1c1681ea4d:1147197139,b08dc58e5c4cb210dffe0f69bc636293:1980486449,e33d898a994cb2104420c25609b71ad9:706414110,9cdc054e494cb210974a9c34384fa4d4:194698533,656cc58a404cb2106d01e8a179a9e6f9:-1639670041</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_user_role_34251db983487210fc59f7a6feaad3ab</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description/><elevated_privilege>false</elevated_privilege><grantable>true</grantable><includes_roles/><name>u_slot_booking_user</name><scoped_admin>false</scoped_admin><suffix/><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:29</sys_created_on><sys_id>34251db983487210fc59f7a6feaad3ab</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking_user</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_user_role_34251db983487210fc59f7a6feaad3ab</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:29</sys_updated_on></sys_user_role></record_update>]]></payload>
+<payload_hash>-1533113473</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>2f421d46838cb210fc59f7a6feaad34e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3435b80000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table/>
+<target_name>u_slot_booking_user</target_name>
+<type>Role</type>
+<update_domain>global</update_domain>
+<update_guid>45251171d488721043163294e995e4de</update_guid>
+<update_guid_history>45251171d488721043163294e995e4de:-1533113473</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_booking_day</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_booking_day" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice&gt;1&lt;/choice&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;Booking Day&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_booking_day&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value="Choice"&gt;choice&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:42:30&lt;/sys_created_on&gt;&lt;sys_id&gt;b2c4153983c43210fc59f7a6feaad32a&lt;/sys_id&gt;&lt;sys_name&gt;Booking Day&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_booking_day&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:42:30&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1135033678</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>63421d46838cb210fc59f7a6feaad33a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3439f30000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking.u_booking_day</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>552551710588721081c37b115b4f920c</update_guid>
+<update_guid_history>552551710588721081c37b115b4f920c:-1135033678</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_number_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_number" label="Number" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_number</element><help/><hint/><label>Number</label><language>en</language><name>u_slot_booking</name><plural>Numbers</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:32</sys_created_on><sys_id>6d25517183887210fc59f7a6feaad361</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Number</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_number_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:32</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>480296917</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>63421d46838cb210fc59f7a6feaad33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3442440000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.Number</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>71255171a4887210230292ac5861457c</update_guid>
+<update_guid_history>71255171a4887210230292ac5861457c:480296917</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_d525517183887210fc59f7a6feaad32d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Default access control on u_slot_booking</description><local_or_existing>Existing</local_or_existing><name>u_slot_booking</name><operation display_value="create">create</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>d525517183887210fc59f7a6feaad32d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_d525517183887210fc59f7a6feaad32d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>1369634245</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>63421d46838cb210fc59f7a6feaad34d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343c530000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>1925517143887210e9a9cc78c0eda031</update_guid>
+<update_guid_history>1925517143887210e9a9cc78c0eda031:1369634245</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_6</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_6" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;6&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_6&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:33&lt;/sys_created_on&gt;&lt;sys_id&gt;59865db183887210fc59f7a6feaad3c3&lt;/sys_id&gt;&lt;sys_name&gt;6&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_6&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:33&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1726976320</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>67421d46838cb210fc59f7a6feaad339</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9b890000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.6</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>9bf699f144887210f5f23d7b0a4bdf69</update_guid>
+<update_guid_history>9bf699f144887210f5f23d7b0a4bdf69:1726976320,83f659f13d887210599a287a8d36fafc:1726976320</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_8_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_8" label="8" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_8</element><help/><hint/><label>8</label><language>en</language><name>u_slot_booking</name><plural>8s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>cbf699f183887210fc59f7a6feaad31f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>8</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_8_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-128879553</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>67421d46838cb210fc59f7a6feaad33c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c6f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.8</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>dbf699f13e887210ea685645ddfbe67f</update_guid>
+<update_guid_history>dbf699f13e887210ea685645ddfbe67f:-128879553</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_e12aba718380b210fc59f7a6feaad33b</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_3&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking three&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var three = g_form.getValue('u_3');
+   if (three == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:03:48&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;e12aba718380b210fc59f7a6feaad33b&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking three&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_e12aba718380b210fc59f7a6feaad33b&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:03:48&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1493760197</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>67421d46838cb210fc59f7a6feaad34c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dc840c00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking three</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>e92aba715d80b2103658f4d49848ce3c</update_guid>
+<update_guid_history>e92aba715d80b2103658f4d49848ce3c:-1493760197</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_2</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_2" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;2&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_2&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:32&lt;/sys_created_on&gt;&lt;sys_id&gt;90661db183887210fc59f7a6feaad34e&lt;/sys_id&gt;&lt;sys_name&gt;2&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_2&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:32&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1938723912</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6b421d46838cb210fc59f7a6feaad338</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9afe0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.2</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>13f699f175887210ce5a496ad429ef48</update_guid>
+<update_guid_history>13f699f175887210ce5a496ad429ef48:-1938723912,baf659f1738872109e6225571e63dce6:-1938723912</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_4_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_4" label="4" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_4</element><help/><hint/><label>4</label><language>en</language><name>u_slot_booking</name><plural>4s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>4ff699f183887210fc59f7a6feaad31a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>4</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_4_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>471978191</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6b421d46838cb210fc59f7a6feaad33b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c3a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.4</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>d3f699f1e588721071663d8d161bde79</update_guid>
+<update_guid_history>d3f699f1e588721071663d8d161bde79:471978191</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_8e6bfa358380b210fc59f7a6feaad397</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_10&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking ten&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var ten = g_form.getValue('u_10');
+   if (ten == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:09:18&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;8e6bfa358380b210fc59f7a6feaad397&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking ten&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_8e6bfa358380b210fc59f7a6feaad397&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:09:18&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>2018476813</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6b421d46838cb210fc59f7a6feaad34b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dcd46ac0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking ten</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>866bfa358880b21034c5c009b8ea7799</update_guid>
+<update_guid_history>866bfa358880b21034c5c009b8ea7799:2018476813</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_b927ddf183887210fc59f7a6feaad35b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="b927ddf183887210fc59f7a6feaad35b" sys_domain="global" table="u_slot_booking" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>u_number</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>cb7991f583887210fc59f7a6feaad36b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_name</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>437991f583887210fc59f7a6feaad36c</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_1</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>c77991f583887210fc59f7a6feaad36c</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_3</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>4f7991f583887210fc59f7a6feaad36c</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_5</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>c37991f583887210fc59f7a6feaad36d</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_7</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>4b7991f583887210fc59f7a6feaad36d</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_9</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>cf7991f583887210fc59f7a6feaad36d</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>7</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>477991f583887210fc59f7a6feaad36e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_today_date</element><position>8</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>cb7991f583887210fc59f7a6feaad36e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_booking_day</element><position>9</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>437991f583887210fc59f7a6feaad36f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_2</element><position>10</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>c77991f583887210fc59f7a6feaad36f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_4</element><position>11</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>4f7991f583887210fc59f7a6feaad36f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_6</element><position>12</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>c37991f583887210fc59f7a6feaad370</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_8</element><position>13</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>4b7991f583887210fc59f7a6feaad370</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_10</element><position>14</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:01:28</sys_created_on><sys_id>cf7991f583887210fc59f7a6feaad370</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="u_slot_booking" sys_domain="global" view="Default view">b927ddf183887210fc59f7a6feaad35b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:01:28</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>u_slot_booking</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:51:17</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b927ddf183887210fc59f7a6feaad35b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_section_b927ddf183887210fc59f7a6feaad35b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:51:17</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>960175943</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6b421d46838cb210fc59f7a6feaad34e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c4598f20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>837991f5b4887210bb89fb4ea0b91873</update_guid>
+<update_guid_history>837991f5b4887210bb89fb4ea0b91873:960175943,642959b518887210e753019fbe4f83ce:-1469299409,76b851b5b38872105dfd36ae927a6501:-1863383692,7527ddf159887210ca36b657ab79f4f4:-1167905027,3d27ddf1558872100b8c11a455f4bfe7:-1959502721</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_db_object_4d94153183887210fc59f7a6feaad39c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access>public</access><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>false</create_access><create_access_controls>true</create_access_controls><delete_access>false</delete_access><filter_extension/><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>SLOT BOOKING</label><live_feed_enabled>false</live_feed_enabled><name>u_slot_booking</name><number_ref display_value="TTD">2c4a913983887210fc59f7a6feaad355</number_ref><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class/><sys_class_name>sys_db_object</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:30</sys_created_on><sys_id>4d94153183887210fc59f7a6feaad39c</sys_id><sys_mod_count>2</sys_mod_count><sys_name>SLOT BOOKING</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_db_object_4d94153183887210fc59f7a6feaad39c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:05:21</sys_updated_on><update_access>false</update_access><user_role display_value="u_slot_booking_user" name="u_slot_booking_user">34251db983487210fc59f7a6feaad3ab</user_role><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+<payload_hash>-1936423961</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6f421d46838cb210fc59f7a6feaad337</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c4926600000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING</target_name>
+<type>Table</type>
+<update_domain>global</update_domain>
+<update_guid>8c6a1539ca887210e8f24f6e83ac9dd6</update_guid>
+<update_guid_history>8c6a1539ca887210e8f24f6e83ac9dd6:-1936423961,f9255171dc887210d7508c409dffff7d:530463257</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_10_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_10" label="10" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_10</element><help/><hint/><label>10</label><language>en</language><name>u_slot_booking</name><plural>10s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>c7f699f183887210fc59f7a6feaad31c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>10</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_10_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1755257687</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6f421d46838cb210fc59f7a6feaad33a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c880000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.10</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>dff699f1c788721099f7f5cfde612982</update_guid>
+<update_guid_history>dff699f1c788721099f7f5cfde612982:-1755257687</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_251bf6358380b210fc59f7a6feaad33d</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_8&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking eight&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var eight = g_form.getValue('u_8');
+   if (eight == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:07:53&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;251bf6358380b210fc59f7a6feaad33d&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking eight&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_251bf6358380b210fc59f7a6feaad33d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:07:53&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1132910911</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6f421d46838cb210fc59f7a6feaad34a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dcbfd580000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking eight</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>2d1bf6355e80b2105d28f14ced8a203e</update_guid>
+<update_guid_history>2d1bf6355e80b2105d28f14ced8a203e:1132910911</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_d925517183887210fc59f7a6feaad332</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>d925517183887210fc59f7a6feaad332</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking.u_slot_booking_user</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="u_slot_booking">d525517183887210fc59f7a6feaad32d</sys_security_acl><sys_update_name>sys_security_acl_role_d925517183887210fc59f7a6feaad332</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><sys_user_role display_value="u_slot_booking_user" name="u_slot_booking_user">34251db983487210fc59f7a6feaad3ab</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>922127998</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>6f421d46838cb210fc59f7a6feaad34d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343c8f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking.u_slot_booking_user</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>5d255171a6887210513dde81731bb742</update_guid>
+<update_guid_history>5d255171a6887210513dde81731bb742:922127998</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_5</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_5" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;5&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_5&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:32&lt;/sys_created_on&gt;&lt;sys_id&gt;c8865db183887210fc59f7a6feaad3c1&lt;/sys_id&gt;&lt;sys_name&gt;5&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_5&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:32&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1336932386</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>a3421d46838cb210fc59f7a6feaad339</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9b6a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.5</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>d7f699f14188721019fd5c2160150f67</update_guid>
+<update_guid_history>d7f699f14188721019fd5c2160150f67:-1336932386,0ff659f1d088721059cbf0b05056e0f6:-1336932386</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_7_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_7" label="7" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_7</element><help/><hint/><label>7</label><language>en</language><name>u_slot_booking</name><plural>7s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>4bf699f183887210fc59f7a6feaad317</sys_id><sys_mod_count>0</sys_mod_count><sys_name>7</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_7_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-2126148765</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>a3421d46838cb210fc59f7a6feaad33c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c610000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.7</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>53f699f122887210866c16a545f87d7e</update_guid>
+<update_guid_history>53f699f122887210866c16a545f87d7e:-2126148765</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_c0ca3a318380b210fc59f7a6feaad302</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_6&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking six&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var six = g_form.getValue('u_6');
+   if (six == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:06:26&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;c0ca3a318380b210fc59f7a6feaad302&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking six&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_c0ca3a318380b210fc59f7a6feaad302&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:06:26&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1552691997</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>a3421d46838cb210fc59f7a6feaad34c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dcaa6b10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking six</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>c8ca3a312780b2106daa8e0d1cfedf03</update_guid>
+<update_guid_history>c8ca3a312780b2106daa8e0d1cfedf03:1552691997</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_10</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_10" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;10&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_10&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:33&lt;/sys_created_on&gt;&lt;sys_id&gt;bd9651f183887210fc59f7a6feaad3a9&lt;/sys_id&gt;&lt;sys_name&gt;10&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_10&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:33&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1749557746</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>a7421d46838cb210fc59f7a6feaad338</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c020000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.10</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>97f699f1ee8872100e4864f097ad4b72</update_guid>
+<update_guid_history>97f699f1ee8872100e4864f097ad4b72:1749557746,8bf699f1d0887210c8ec702b6c44fa11:1749557746</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_3_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_3" label="3" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_3</element><help/><hint/><label>3</label><language>en</language><name>u_slot_booking</name><plural>3s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>cff699f183887210fc59f7a6feaad315</sys_id><sys_mod_count>0</sys_mod_count><sys_name>3</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_3_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1525291021</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>a7421d46838cb210fc59f7a6feaad33b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c2c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.3</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>5bf699f1f288721091c26ac36dbfba77</update_guid>
+<update_guid_history>5bf699f1f288721091c26ac36dbfba77:-1525291021</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_855d153d83887210fc59f7a6feaad34d</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Number of &lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onLoad() {
+   //Type appropriate comment here, and begin script below
+   g_form.setDisplay('u_1',false)
+   g_form.setDisplay('u_2',false)
+   g_form.setDisplay('u_3',false)
+   g_form.setDisplay('u_4',false)
+   g_form.setDisplay('u_5',false)
+   g_form.setDisplay('u_6',false)
+   g_form.setDisplay('u_7',false)
+   g_form.setDisplay('u_8',false)
+   g_form.setDisplay('u_9',false)
+   g_form.setDisplay('u_10',false)
+
+   
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 10:36:30&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;855d153d83887210fc59f7a6feaad34d&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Number of &lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_855d153d83887210fc59f7a6feaad34d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 10:36:30&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onLoad&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1603927757</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>a7421d46838cb210fc59f7a6feaad34b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c65aa300000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Number of </target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>94816971abc8721049266dfafd850dc2</update_guid>
+<update_guid_history>94816971abc8721049266dfafd850dc2:-1603927757</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_module_9925517183887210fc59f7a6feaad329</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="SLOT BOOKING">d125517183887210fc59f7a6feaad31a</application><filter/><name>SLOT BOOKINGs</name><order/><path/><path_relative_to_root>false</path_relative_to_root><roles>u_slot_booking_user</roles><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:30</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9925517183887210fc59f7a6feaad329</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SLOT BOOKINGs</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_module_9925517183887210fc59f7a6feaad329</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:30</sys_updated_on><table>u_slot_booking</table><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
+<payload_hash>-1304901054</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>a7421d46838cb210fc59f7a6feaad34e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343bd00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKINGs</target_name>
+<type>Module</type>
+<update_domain>global</update_domain>
+<update_guid>9d255171628872100c266ae00809c22b</update_guid>
+<update_guid_history>9d255171628872100c266ae00809c22b:-1304901054</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_choice_u_slot_booking_u_booking_day</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_choice action="INSERT_OR_UPDATE" field="u_booking_day" table="u_slot_booking" version="3"><sys_choice_set action="INSERT_OR_UPDATE"><element>u_booking_day</element><name>u_slot_booking</name><sys_class_name>sys_choice_set</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:43:20</sys_created_on><sys_id>d955557183887210fc59f7a6feaad3db</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_booking_day</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_choice_u_slot_booking_u_booking_day</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:43:20</sys_updated_on></sys_choice_set><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_booking_day</element><hint/><inactive>false</inactive><label>MONDAY</label><language>en</language><name>u_slot_booking</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:43:20</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4945557183887210fc59f7a6feaad3d8</sys_id><sys_mod_count>3</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:44:12</sys_updated_on><value>monday</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_booking_day</element><hint/><inactive>false</inactive><label>TUESDAY</label><language>en</language><name>u_slot_booking</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:43:55</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9d55d57183887210fc59f7a6feaad360</sys_id><sys_mod_count>3</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:46:10</sys_updated_on><value>tuesday</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_booking_day</element><hint/><inactive>false</inactive><label>WEDNESDAY</label><language>en</language><name>u_slot_booking</name><sequence>300</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:44:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3d75d57183887210fc59f7a6feaad361</sys_id><sys_mod_count>3</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:46:15</sys_updated_on><value>wednesday</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_booking_day</element><hint/><inactive>false</inactive><label>THURSDAY</label><language>en</language><name>u_slot_booking</name><sequence>400</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:45:02</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f4a59db983487210fc59f7a6feaad353</sys_id><sys_mod_count>2</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:46:23</sys_updated_on><value>thursday</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_booking_day</element><hint/><inactive>false</inactive><label>FRIDAY</label><language>en</language><name>u_slot_booking</name><sequence>500</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:45:09</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>26b59d7d83083210fc59f7a6feaad338</sys_id><sys_mod_count>2</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:46:29</sys_updated_on><value>friday</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_booking_day</element><hint/><inactive>false</inactive><label>SATURDAY</label><language>en</language><name>u_slot_booking</name><sequence>600</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:45:17</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c4c5dd7183887210fc59f7a6feaad3ce</sys_id><sys_mod_count>2</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:46:37</sys_updated_on><value>saturday</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>u_booking_day</element><hint/><inactive>false</inactive><label>SUNDAY</label><language>en</language><name>u_slot_booking</name><sequence>700</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:47:17</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c2c511b183887210fc59f7a6feaad37a</sys_id><sys_mod_count>2</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:47:27</sys_updated_on><value>sunday</value></sys_choice></sys_choice></record_update>]]></payload>
+<payload_hash>-520277538</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ab421d46838cb210fc59f7a6feaad337</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c38c0b10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.Booking Day</target_name>
+<type>Choice list</type>
+<update_domain>global</update_domain>
+<update_guid>294699b10988721037bb98411f7a7e03</update_guid>
+<update_guid_history>294699b10988721037bb98411f7a7e03:-520277538,a04659b1168872104afd2ed36f1530fe:1138746612,9b36d5b17d8872102f90527178060047:-628643557,e91695b11d88721041ee6e06f4b0ab0b:828034524,670695b1e68872101d89fe2335094206:-462426203,ce0695b1ee887210dbde70d4032d7e00:875472207,8c0615b1958872105b7947bce57bbd92:2032137556,0bf515b1f788721077ffa2e6c8e3908d:207896330,88f59db9d34872101be7727b672e5bc3:-1972776735,36e59db93b48721011203de5c1358abe:954958421,d1e591b127887210ad1194f37d7a1d7a:-656258417,7ed591b19e88721022eac873159ef074:-115864796,ddd511b1f6887210581c1f5deb0a687d:1793267287,4ec5dd71868872100fa58c030e0d6ed1:1549677965,3fb5dd714988721097a0ca799f7c55c7:-1325342249,d2b59d715088721015b55fc57aa3377b:159570119,47a5d1fdf1487210d24e71acb51d869c:1906652562,f4a55d710e887210464c7243112cc82d:-138281179,f6955d7102887210de761fc6b9b23128:310628561,82859971fa88721098d20d9ff0a7ee12:322057774,fd75197113887210e413bbce10326585:-319014386,ed6519712988721007bf66d977b97d80:-990178263,0355d57159887210b7aacfeaa3737a76:1724790661,dd555571c88872103079b3b88623ccdd:-624150100</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_today_date</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_today_date" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;Today Date&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_today_date&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;glide_date&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:59:56&lt;/sys_created_on&gt;&lt;sys_id&gt;9e0919b583887210fc59f7a6feaad385&lt;/sys_id&gt;&lt;sys_name&gt;Today Date&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_today_date&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:59:56&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1249281028</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ab421d46838cb210fc59f7a6feaad33a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c44309e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.Today Date</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>6c2999b5798872106085b6e4afdf3a6f</update_guid>
+<update_guid_history>6c2999b5798872106085b6e4afdf3a6f:1249281028,642959b5af887210f1ba0260f3a22ad0:1249281028</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_number_2c4a913983887210fc59f7a6feaad355</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number"><sys_number action="INSERT_OR_UPDATE"><category display_value="" name="u_slot_booking">u_slot_booking</category><maximum_digits>7</maximum_digits><number>1000</number><prefix>TTD</prefix><sys_class_name>sys_number</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 10:05:21</sys_created_on><sys_id>2c4a913983887210fc59f7a6feaad355</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TTD</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_number_2c4a913983887210fc59f7a6feaad355</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 10:05:21</sys_updated_on></sys_number></record_update>]]></payload>
+<payload_hash>-1417773476</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ab421d46838cb210fc59f7a6feaad33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c4927dc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table/>
+<target_name>TTD</target_name>
+<type>Number</type>
+<update_domain>global</update_domain>
+<update_guid>8c6a1539998872107920bfdc661583d8</update_guid>
+<update_guid_history>8c6a1539998872107920bfdc661583d8:-1417773476</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_229a7af18380b210fc59f7a6feaad316</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_5&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking five&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var five = g_form.getValue('u_5');
+   if (five == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:05:47&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;229a7af18380b210fc59f7a6feaad316&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking five&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_229a7af18380b210fc59f7a6feaad316&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:05:47&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>46806403</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ab421d46838cb210fc59f7a6feaad34a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dca0e6c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking five</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>2a9a7af1be80b21032637c70de2e2517</update_guid>
+<update_guid_history>2a9a7af1be80b21032637c70de2e2517:46806403</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_ad25517183887210fc59f7a6feaad354</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>ad25517183887210fc59f7a6feaad354</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking.u_slot_booking_user</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="u_slot_booking">a925517183887210fc59f7a6feaad351</sys_security_acl><sys_update_name>sys_security_acl_role_ad25517183887210fc59f7a6feaad354</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><sys_user_role display_value="u_slot_booking_user" name="u_slot_booking_user">34251db983487210fc59f7a6feaad3ab</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>392787469</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ab421d46838cb210fc59f7a6feaad34d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343d8b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking.u_slot_booking_user</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>a1255171018872108c522a5d39616957</update_guid>
+<update_guid_history>a1255171018872108c522a5d39616957:392787469</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_application_5125517183887210fc59f7a6feaad311</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application"><sys_app_application action="INSERT_OR_UPDATE"><active>true</active><category display_value="Custom Applications">e0355b31ef303000a61d5a3615c0fb78</category><description/><device_type>browser</device_type><hint/><name>SLOT BOOKING</name><order>100</order><roles>u_slot_booking_user</roles><sys_class_name>sys_app_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:30</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5125517183887210fc59f7a6feaad311</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SLOT BOOKING</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_app_application_5125517183887210fc59f7a6feaad311</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:30</sys_updated_on><title>SLOT BOOKING</title><view_name/></sys_app_application></record_update>]]></payload>
+<payload_hash>-1430809300</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>af421d46838cb210fc59f7a6feaad336</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343ab00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table/>
+<target_name>SLOT BOOKING</target_name>
+<type>Application Menu</type>
+<update_domain>global</update_domain>
+<update_guid>15255171f1887210fc1dbb77e271fe14</update_guid>
+<update_guid_history>15255171f1887210fc1dbb77e271fe14:-1430809300</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_9</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_9" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;9&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_9&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:33&lt;/sys_created_on&gt;&lt;sys_id&gt;749699b183887210fc59f7a6feaad307&lt;/sys_id&gt;&lt;sys_name&gt;9&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_9&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:33&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1966199450</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>af421d46838cb210fc59f7a6feaad339</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9be40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.9</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>d3f699f17b887210e51651319af85f70</update_guid>
+<update_guid_history>d3f699f17b887210e51651319af85f70:-1966199450,07f699f13b88721018af408a0977150c:-1966199450</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_name_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_name" label="Name" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_name</element><help/><hint/><label>Name</label><language>en</language><name>u_slot_booking</name><plural>Names</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>6925517183887210fc59f7a6feaad360</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Name</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_name_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>664304273</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>af421d46838cb210fc59f7a6feaad33c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3442360000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.Name</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>79255171d6887210f2102879464f057a</update_guid>
+<update_guid_history>79255171d6887210f2102879464f057a:664304273</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_a925517183887210fc59f7a6feaad351</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Default access control on u_slot_booking</description><local_or_existing>Existing</local_or_existing><name>u_slot_booking</name><operation display_value="delete">delete</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>a925517183887210fc59f7a6feaad351</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_a925517183887210fc59f7a6feaad351</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>1255031587</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>af421d46838cb210fc59f7a6feaad34c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343d690000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>2d255171418872102c1d0342db08b053</update_guid>
+<update_guid_history>2d255171418872102c1d0342db08b053:1255031587</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_1</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_1" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;1&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_1&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:32&lt;/sys_created_on&gt;&lt;sys_id&gt;a9561db183887210fc59f7a6feaad346&lt;/sys_id&gt;&lt;sys_name&gt;1&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_1&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:32&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-707665322</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e3421d46838cb210fc59f7a6feaad338</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9add0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.1</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>5ff699f1eb8872108049ec4052521d45</update_guid>
+<update_guid_history>5ff699f1eb8872108049ec4052521d45:-707665322,36f659f14c887210f51aafc807a4a8e1:-707665322</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_2_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_2" label="2" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_2</element><help/><hint/><label>2</label><language>en</language><name>u_slot_booking</name><plural>2s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>47f699f183887210fc59f7a6feaad321</sys_id><sys_mod_count>0</sys_mod_count><sys_name>2</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_2_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>772407063</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e3421d46838cb210fc59f7a6feaad33b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c200000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.2</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>dff699f16e88721028cf348d7168c175</update_guid>
+<update_guid_history>dff699f16e88721028cf348d7168c175:772407063</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_7deaf2358380b210fc59f7a6feaad34d</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_7&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking seven&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var seven = g_form.getValue('u_7');
+   if (seven == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:07:06&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;7deaf2358380b210fc59f7a6feaad34d&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking seven&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_7deaf2358380b210fc59f7a6feaad34d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:07:06&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1322169087</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e3421d46838cb210fc59f7a6feaad34b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dcb45210000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking seven</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>46eaf2352780b21015bf509263edb94f</update_guid>
+<update_guid_history>46eaf2352780b21015bf509263edb94f:1322169087</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_application_d125517183887210fc59f7a6feaad31a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application"><sys_ui_application action="INSERT_OR_UPDATE"><active>true</active><hint/><name>SLOT BOOKING</name><order/><roles>u_slot_booking_user</roles><sys_class_name>sys_ui_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:30</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d125517183887210fc59f7a6feaad31a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SLOT BOOKING</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_application_d125517183887210fc59f7a6feaad31a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:30</sys_updated_on></sys_ui_application></record_update>]]></payload>
+<payload_hash>-702570141</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e3421d46838cb210fc59f7a6feaad34e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343b440000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table/>
+<target_name>SLOT BOOKING</target_name>
+<type>Application Menu</type>
+<update_domain>global</update_domain>
+<update_guid>d5255171fb887210e1f0e3d699d26e28</update_guid>
+<update_guid_history>d5255171fb887210e1f0e3d699d26e28:-702570141</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_module_5925517183887210fc59f7a6feaad315</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="SLOT BOOKING">5125517183887210fc59f7a6feaad311</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>SLOT BOOKINGs</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>u_slot_booking</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>u_slot_booking_user</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:30</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5925517183887210fc59f7a6feaad315</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SLOT BOOKINGs</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_app_module_5925517183887210fc59f7a6feaad315</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:30</sys_updated_on><timeline_page/><title>SLOT BOOKINGs</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+<payload_hash>-1748882625</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e7421d46838cb210fc59f7a6feaad337</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343b080000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKINGs</target_name>
+<type>Module</type>
+<update_domain>global</update_domain>
+<update_guid>5d2551711b887210fcb9ae2faf17c318</update_guid>
+<update_guid_history>5d2551711b887210fcb9ae2faf17c318:-1748882625</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_number</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_number" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;Number&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value&gt;javascript:getNextObjNumberPadded();&lt;/default_value&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value display_value="Get Next Padded Number"&gt;fdcb83a85f220100a9ad2572f2b4773c&lt;/dynamic_default_value&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_number&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value="String"&gt;string&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:42:29&lt;/sys_created_on&gt;&lt;sys_id&gt;9694d1b183883210fc59f7a6feaad328&lt;/sys_id&gt;&lt;sys_name&gt;Number&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_number&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 10:08:18&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;true&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>494935994</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e7421d46838cb210fc59f7a6feaad33a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c4bd98f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.Number</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>db0b5579ac8872106265c1aa061f3880</update_guid>
+<update_guid_history>db0b5579ac8872106265c1aa061f3880:494935994,01251171048872105a1ba85ed98c35e8:673761066</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking__en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="" label="SLOT BOOKING" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element/><help/><hint/><label>SLOT BOOKING</label><language>en</language><name>u_slot_booking</name><plural>SLOT BOOKINGs</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>6525517183887210fc59f7a6feaad35e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SLOT BOOKING</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking__en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-940115141</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e7421d46838cb210fc59f7a6feaad33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c34422a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>b1255171fe8872108a3f3a644838ac79</update_guid>
+<update_guid_history>b1255171fe8872108a3f3a644838ac79:-940115141</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_1c4bf2f18380b210fc59f7a6feaad310</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_9&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking nine&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var nine = g_form.getValue('u_9');
+   if (nine == 'true')
+   {
+	g_form.setDisplay('u_1',false);
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_1',true);
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 17:08:38&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;1c4bf2f18380b210fc59f7a6feaad310&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking nine&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_1c4bf2f18380b210fc59f7a6feaad310&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 17:08:38&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1271776305</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e7421d46838cb210fc59f7a6feaad34a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dccac340000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking nine</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>144bf2f12e80b210e2c56010d5d30412</update_guid>
+<update_guid_history>144bf2f12e80b210e2c56010d5d30412:-1271776305</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_1925517183887210fc59f7a6feaad347</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>1925517183887210fc59f7a6feaad347</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking.u_slot_booking_user</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_security_acl display_value="u_slot_booking">1525517183887210fc59f7a6feaad344</sys_security_acl><sys_update_name>sys_security_acl_role_1925517183887210fc59f7a6feaad347</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><sys_user_role display_value="u_slot_booking_user" name="u_slot_booking_user">34251db983487210fc59f7a6feaad3ab</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-958749955</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>e7421d46838cb210fc59f7a6feaad34d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343cea0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking.u_slot_booking_user</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>1d2551717c887210580acf8df4f62249</update_guid>
+<update_guid_history>1d2551717c887210580acf8df4f62249:-958749955</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_8</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_8" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;8&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_8&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:33&lt;/sys_created_on&gt;&lt;sys_id&gt;af8611f183887210fc59f7a6feaad3d6&lt;/sys_id&gt;&lt;sys_name&gt;8&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:33&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-735140860</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>eb421d46838cb210fc59f7a6feaad339</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9bc40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.8</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>13f699f1db887210b5c6f72f9a98d16e</update_guid>
+<update_guid_history>13f699f1db887210b5c6f72f9a98d16e:-735140860,8ff699f1b18872101ec10a3c9c522f06:-735140860</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_booking_day_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_booking_day" label="Booking Day" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_booking_day</element><help/><hint/><label>Booking Day</label><language>en</language><name>u_slot_booking</name><plural>Booking Days</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:32</sys_created_on><sys_id>2125517183887210fc59f7a6feaad363</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Booking Day</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_booking_day_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:32</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-168394839</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>eb421d46838cb210fc59f7a6feaad33c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c34421a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.Booking Day</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>79255171e288721044934fe427e56977</update_guid>
+<update_guid_history>79255171e288721044934fe427e56977:-168394839</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_1525517183887210fc59f7a6feaad344</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Default access control on u_slot_booking</description><local_or_existing>Existing</local_or_existing><name>u_slot_booking</name><operation display_value="read">read</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:42:31</sys_created_on><sys_id>1525517183887210fc59f7a6feaad344</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_slot_booking</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_security_acl_1525517183887210fc59f7a6feaad344</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:42:31</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>1133803001</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>eb421d46838cb210fc59f7a6feaad34c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c343cc40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>u_slot_booking</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>952551716488721067b5b507e77f1046</update_guid>
+<update_guid_history>952551716488721067b5b507e77f1046:1133803001</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_u_slot_booking_u_4</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_4" table="u_slot_booking"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;4&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_4&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;u_slot_booking&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 09:50:32&lt;/sys_created_on&gt;&lt;sys_id&gt;7e765db183887210fc59f7a6feaad3bf&lt;/sys_id&gt;&lt;sys_name&gt;4&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_u_slot_booking_u_4&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 09:50:32&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-105873796</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ef421d46838cb210fc59f7a6feaad338</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9b480000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.4</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>97f699f1c6887210699036687af0c34c</update_guid>
+<update_guid_history>97f699f1c6887210699036687af0c34c:-105873796,87f659f1398872105299d48cfde472f1:-105873796</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_u_slot_booking_u_6_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_6" label="6" language="en" table="u_slot_booking"><sys_documentation action="INSERT_OR_UPDATE"><element>u_6</element><help/><hint/><label>6</label><language>en</language><name>u_slot_booking</name><plural>6s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-09-18 09:50:33</sys_created_on><sys_id>c3f699f183887210fc59f7a6feaad319</sys_id><sys_mod_count>0</sys_mod_count><sys_name>6</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_u_slot_booking_u_6_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-09-18 09:50:33</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>171549319</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ef421d46838cb210fc59f7a6feaad33b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995c3b9c540000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>SLOT BOOKING.6</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>d7f699f1858872104b3b59d22016107c</update_guid>
+<update_guid_history>d7f699f1858872104b3b59d22016107c:171549319</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_94a2b2798340b210fc59f7a6feaad3e8</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;u_1&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Slot Booking one&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+   var one = g_form.getValue('u_1');
+   if (one == 'true')
+   {
+	g_form.setDisplay('u_2',false);
+	g_form.setDisplay('u_3',false);
+	g_form.setDisplay('u_4',false);
+	g_form.setDisplay('u_5',false);
+	g_form.setDisplay('u_6',false);
+	g_form.setDisplay('u_7',false);
+	g_form.setDisplay('u_8',false);
+	g_form.setDisplay('u_9',false);
+	g_form.setDisplay('u_10',false);
+	g_form.setReadOnly('u_booing_day',true);
+	g_form.addInfoMessage("Thankyou for choosing this slot, we will allow only one slot for day");
+   }
+   
+   else
+   {
+	g_form.setDisplay('u_2',true);
+	g_form.setDisplay('u_3',true);
+	g_form.setDisplay('u_4',true);
+	g_form.setDisplay('u_5',true);
+	g_form.setDisplay('u_6',true);
+	g_form.setDisplay('u_7',true);
+	g_form.setDisplay('u_8',true);
+	g_form.setDisplay('u_9',true);
+	g_form.setDisplay('u_10',true);
+	g_form.setReadOnly('u_booing_day',false);
+	g_form.clearMessages();
+
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-09-18 16:54:54&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;94a2b2798340b210fc59f7a6feaad3e8&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Slot Booking one&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_94a2b2798340b210fc59f7a6feaad3e8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-09-18 16:59:03&lt;/sys_updated_on&gt;&lt;table&gt;u_slot_booking&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1925638233</payload_hash>
+<remote_update_set display_value="Slot Booking">6b421d46838cb210fc59f7a6feaad336</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-09-19 04:08:35</sys_created_on>
+<sys_id>ef421d46838cb210fc59f7a6feaad34b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1995dc3e55f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-09-19 04:08:35</sys_updated_on>
+<table>u_slot_booking</table>
+<target_name>Slot Booking one</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>c4193af54940b21024046289447c2b1e</update_guid>
+<update_guid_history>c4193af54940b21024046289447c2b1e:1925638233,9778ba318880b2105beea3633a9a6fa3:-9809573,d31832b92b40b2109266e89b8bc428a3:441664956</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
